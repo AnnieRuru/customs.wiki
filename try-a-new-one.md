@@ -1,0 +1,1 @@
+this page also has footer ?
